@@ -14,7 +14,7 @@ print(f"Train: {X_train.shape}, Test: {X_test.shape}")
 from sklearn.preprocessing import StandardScaler
 scaler = StandardScaler()
 X_train_scaled = scaler.fit_transform(X_train)
-X_test_scaled = scaler.fit_transform(X_test)
+X_test_scaled = scaler.transform(X_test)
 print(f"Train mean: {X_train_scaled.mean(axis=0)[:3]}")
 print(f"Train std:  {X_train_scaled.std(axis=0)[:3]}")
 

@@ -43,3 +43,14 @@ plt.legend()
 
 # Show graph
 plt.show()
+
+
+graph = data[0]
+
+def dependency_tree(node, level=0):
+    print("  " * level + "|-- " + node)
+
+    for dep in graph.get(node, []):
+        dependency_tree(dep, level + 1)
+
+dependency_tree("web_app")
